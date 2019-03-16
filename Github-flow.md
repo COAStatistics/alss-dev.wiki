@@ -59,7 +59,7 @@ $ git commit -m "完成A功能"
 切回master分支，取得更新
 ```
 $ git checkout master
-$ git fetch coa
+$ git fetch coa master
 $ git merge --ff-only coa/master
 ```
 
