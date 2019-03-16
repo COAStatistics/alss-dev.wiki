@@ -9,7 +9,7 @@
 $ git checkout -b update-model
 ```
 
-4. 完成後commit，push到自己倉庫
+4. 完成後commit，push到自己倉庫，（請先確保已經執行過#feature-branch-update，確保已跟coa同步過）
 ```
 $ git push origin update-model
 ```
