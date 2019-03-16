@@ -28,25 +28,25 @@ $ git branch -D update-model
 
 #### Master branch update
 
-1. 我們要從遠端倉庫取最新的程式碼，先新增一個遠端來源，假設命名為`upstream`
+1. 我們要從遠端倉庫取最新的程式碼，先新增一個遠端來源，假設命名為`coa`
 
 ```
-$ git remote add upstream https://github.com/COAStatistics/alss-dev
+$ git remote add coa https://github.com/COAStatistics/alss-dev
 ```
 
 3. 向遠端來源下載(fetch)新的程式碼
 ```
-$ git fetch upstream master
+$ git fetch coa master
 ```
 
 4. Merge至本地的master
 ```
-$ git merge --ff-only upstream/master
+$ git merge --ff-only coa/master
 ``` 
 
 5. 如果要比較本地與遠端的差別
 ```
-$ git fetch upstream master:temp
+$ git fetch coa master:temp
 $ git diff temp
 ```
 
@@ -59,8 +59,8 @@ $ git commit -m "完成A功能"
 切回master分支，取得更新
 ```
 $ git checkout master
-$ git fetch upstream
-$ git merge --ff-only upstream/master
+$ git fetch coa
+$ git merge --ff-only coa/master
 ```
 
 **切回功能分支**，用rebase將功能分支接上master
