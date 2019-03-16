@@ -11,7 +11,7 @@ $ git checkout -b update-model
 
 4. 完成後commit，push到自己倉庫
 ```
-$ git push --set-upstream origin update-model
+$ git push origin update-model
 ```
 
 5. 發pull request回組織的倉庫，如：
