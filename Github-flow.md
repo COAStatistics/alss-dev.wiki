@@ -4,7 +4,7 @@
 
 1. 先把專案`COAStatistics/alss-dev` fork至自己的倉庫
 2. clone自己倉庫的專案，如`yourname/alss-dev`
-3. 開發任何功能或修改bug時皆開新的branch，命名就是以你要做什麼事情，如`update-model`
+3. 開發任何功能或修改bug時皆開新的branch，命名就是以你要做什麼事情，如`update-model`，（請先確保已經執行過[master-branch-update](https://github.com/COAStatistics/alss-dev/wiki/Github-flow#master-branch-update)，確保已跟coa同步過）
 ```
 $ git checkout -b update-model
 ```
