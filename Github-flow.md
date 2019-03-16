@@ -36,7 +36,7 @@ $ git remote add upstream https://github.com/COAStatistics/alss-dev
 
 3. 向遠端來源下載(fetch)新的程式碼
 ```
-$ git fetch upstream
+$ git fetch upstream master
 ```
 
 4. Merge至本地的master
